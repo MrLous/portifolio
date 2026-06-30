@@ -1,0 +1,51 @@
+.btnBig{
+    width: 250px;
+    font-size: 30px;
+    background: transparent;
+    color: #f0f8ff;
+    border: #f0f8ff solid 1px;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bolder;
+    margin-top: 15px;
+    cursor: pointer;
+    justify-items: center;
+
+}
+
+.btnBigClick{
+    width: 250px;
+    font-size: 30px;    
+    font-weight: bolder;
+    background: transparent;    
+    background-color: #74FAC0;
+    border: #aafdd9 solid 1px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.btnBig:hover{
+    color:  #010B28;
+    background-color: #f0f8ff;
+    transition-duration: 0.3s;
+    border: #010B28 solid 1px;
+}
+
+@media screen and (max-width: 1100px){
+    .btnBig{
+        width: 70px;
+        font-size: 10px;
+        border-radius: 10px;
+        padding: 5px;
+        margin: 10px;
+    }
+    
+    .btnBigClick{
+        width: 70px;
+        font-size: 10px;
+        border-radius: 10px;
+        padding: 5px;
+        margin: 10px;
+    }
+}

@@ -1,0 +1,79 @@
+.container{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:-10;
+    pointer-events:none;
+}
+
+.blob{
+    position:absolute;
+    width:700px;
+    height:700px;
+    border-radius:50%;
+    filter:blur(180px);
+    opacity:.18;
+}
+
+.blue{
+    background:#2E8BFF;
+    top:-250px;
+    left:-150px;
+    animation:floatBlue 16s ease-in-out infinite;
+}
+
+.purple{
+    background:#7C3AED;
+    bottom:-300px;
+    right:-150px;
+    animation:floatPurple 20s ease-in-out infinite;
+}
+
+.green{
+    background:#00D9FF;
+    bottom:-300px;
+    right:-150px;
+    animation:floatGreen 20s ease-in-out infinite;
+}
+
+@keyframes floatBlue{
+    0%{
+        transform:translate(0,0);
+    }
+
+    50%{
+        transform:translate(120px,60px);
+    }
+
+    100%{
+        transform:translate(0,0);
+    }
+}
+
+@keyframes floatPurple{
+    0%{
+        transform:translate(0,0);
+    }
+
+    50%{
+        transform:translate(-100px,-60px);
+    }
+
+    100%{
+        transform:translate(0,0);
+    }
+}
+
+@keyframes floatGreen{
+    0%{
+        transform:translate(0,0);
+    }
+
+    50%{
+        transform:translate(60px,10px);
+    }
+
+    100%{
+        transform:translate(0,0);
+    }
+}
