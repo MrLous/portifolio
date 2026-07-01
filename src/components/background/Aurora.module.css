@@ -29,11 +29,11 @@
     animation:floatPurple 20s ease-in-out infinite;
 }
 
-.green{
+.cyan{
     background:#00D9FF;
-    bottom:-300px;
-    right:-150px;
-    animation:floatGreen 20s ease-in-out infinite;
+    top:250px;
+    left:150px;
+    animation:floatCyan 18s ease-in-out infinite;
 }
 
 @keyframes floatBlue{
@@ -64,13 +64,13 @@
     }
 }
 
-@keyframes floatGreen{
+@keyframes floatCyan{
     0%{
         transform:translate(0,0);
     }
 
     50%{
-        transform:translate(60px,10px);
+        transform:translate(-60px,-10px);
     }
 
     100%{
